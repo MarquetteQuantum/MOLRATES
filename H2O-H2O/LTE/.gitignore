@@ -1,0 +1,4 @@
+# Ignore large raw text databases
+*.txt
+!ortho_channels.dat
+!para_channels.dat
