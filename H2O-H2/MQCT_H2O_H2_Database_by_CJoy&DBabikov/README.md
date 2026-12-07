@@ -30,7 +30,7 @@ Unzip the cross sections into `MQCT_Cross_Sections/<system>/`, then run:
 | `Thermal_Rates/` | IS FS k(T) |
 
 Rates are in cm³ s⁻¹, in the H2O de-excitation direction, with level numbers as in
-`Energy_Levels/`. Excitation rates follow from detailed balance.
+`Energy_Levels/`. 
 
 ## Citation
 
